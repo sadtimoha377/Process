@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Processes\\ProcessRunner.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "WorkerProcess\\WorkerProcess.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mcalchemist\\source\\repos\\Processes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6A0774-C08E-4FF6-B691-00A56B39BD05}|Processes\\Processes.csproj|c:\\users\\mcalchemist\\source\\repos\\processes\\processes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF6A0774-C08E-4FF6-B691-00A56B39BD05}|Processes\\Processes.csproj|solutionrelative:processes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{70AC76F6-5AC0-4741-8C04-DE5CF9E1D51C}|WorkerProcess\\WorkerProcess.csproj|c:\\users\\mcalchemist\\source\\repos\\processes\\workerprocess\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{70AC76F6-5AC0-4741-8C04-DE5CF9E1D51C}|WorkerProcess\\WorkerProcess.csproj|solutionrelative:workerprocess\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF6A0774-C08E-4FF6-B691-00A56B39BD05}|Processes\\ProcessRunner.csproj|c:\\users\\mcalchemist\\source\\repos\\processes\\processes\\processrunner.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AF6A0774-C08E-4FF6-B691-00A56B39BD05}|Processes\\ProcessRunner.csproj|solutionrelative:processes\\processrunner.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProcessRunner",
+              "DocumentMoniker": "C:\\Users\\mcalchemist\\source\\repos\\Processes\\Processes\\ProcessRunner.csproj",
+              "RelativeDocumentMoniker": "Processes\\ProcessRunner.csproj",
+              "ToolTip": "C:\\Users\\mcalchemist\\source\\repos\\Processes\\Processes\\ProcessRunner.csproj",
+              "RelativeToolTip": "Processes\\ProcessRunner.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-26T06:06:29.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mcalchemist\\source\\repos\\Processes\\WorkerProcess\\Program.cs",
+              "RelativeDocumentMoniker": "WorkerProcess\\Program.cs",
+              "ToolTip": "C:\\Users\\mcalchemist\\source\\repos\\Processes\\WorkerProcess\\Program.cs",
+              "RelativeToolTip": "WorkerProcess\\Program.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAuwGgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:06:15.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mcalchemist\\source\\repos\\Processes\\Processes\\Program.cs",
+              "RelativeDocumentMoniker": "Processes\\Program.cs",
+              "ToolTip": "C:\\Users\\mcalchemist\\source\\repos\\Processes\\Processes\\Program.cs",
+              "RelativeToolTip": "Processes\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAB8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-26T06:05:44.984Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
